@@ -1,8 +1,8 @@
 {
     "version": "1.0.1",
-    "downloadUrl": "https://yourserver.com/downloads/YourApp-v1.0.1.exe",
+    "downloadUrl": "https://github.com/murtada-ctf/dropeye/releases/download/release/DropEye.exe",
     "releaseNotes": "• Fixed login issues\n• Improved performance\n• Added new features",
-    "releaseDate": "2024-12-15T10:00:00Z",
+    "releaseDate": "2025-08-11T10:00:00Z",
     "forceUpdate": false,
-    "fileSize": 15728640
+    "fileSize": 119696707
 }
