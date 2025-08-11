@@ -1,0 +1,8 @@
+{
+    "version": "1.0.1",
+    "downloadUrl": "https://yourserver.com/downloads/YourApp-v1.0.1.exe",
+    "releaseNotes": "• Fixed login issues\n• Improved performance\n• Added new features",
+    "releaseDate": "2024-12-15T10:00:00Z",
+    "forceUpdate": false,
+    "fileSize": 15728640
+}
